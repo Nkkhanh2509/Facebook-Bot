@@ -126,7 +126,7 @@ HELP_INFO = {
 | `/reload` | Tải lại toàn bộ cấu trúc module lập tức không cần restart bot | Owner / Admin |
 | `/rnbot` | Thay đổi biệt danh (nickname) của bot trong nhóm chat | Admin / QTV Nhóm |
 | `/system` | Xem chi tiết phần cứng hệ thống (CPU, RAM, Uptime, Ping) | Mọi người |
-| `/ghep` | Ghép đôi Tinder VIP (giao diện gradient, bóng mờ mịn, heart gif) | Mọi người |
+| `/ghep` | Ghép đôi Tinder  | Mọi người |
 | `/tarot` | Bói bài Tarot hàng ngày ngẫu nhiên | Mọi người |
 | `/tiktok` | Tìm kiếm hoặc tải video từ TikTok | Mọi người |
 | `/menu` | Hiển thị bảng danh sách các lệnh đang có kèm hướng dẫn | Mọi người |
@@ -241,7 +241,7 @@ HELP_INFO = {
 | `/reload` | Reload all modules immediately without restarting | Owner / Admin |
 | `/rnbot` | Change the bot's nickname in the group | Admin / Group Admin |
 | `/system` | View system status (CPU, RAM, Uptime, Ping) | Everyone |
-| `/ghep` | Tinder VIP Matchmaking (Beautiful gradient card, blur shadows) | Everyone |
+| `/ghep` | Tinder  | Everyone |
 | `/tarot` | Daily Tarot reading | Everyone |
 | `/tiktok` | Search and download TikTok videos | Everyone |
 | `/menu` | Display list of commands with usage | Everyone |
