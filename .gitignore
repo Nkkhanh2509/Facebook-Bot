@@ -1,0 +1,18 @@
+# Credentials
+cookie.json
+autologin.json
+cookies.txt
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+ENV/
+
+# OS
+.DS_Store
+Thumbs.db
